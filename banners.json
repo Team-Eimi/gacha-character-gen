@@ -173,7 +173,7 @@
         },
         {
             "name": "art-meme",
-            "hidden": true,
+            "hidden": false,
             "displayName": "Art Meme",
             "status": "active",
             "drops": [
